@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sample digger</title>
+<meta name="description" content="Type a song, hear the record it sampled, see how it was flipped, and dig up records to sample next.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23101114'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23ff6d4f'/%3E%3Ccircle cx='16' cy='16' r='1.6' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700;800;900&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="in">
+  <nav><b><a href="#home">Sample digger</a></b><a href="#home">Dig</a><a href="#crate" id="navCrate">My crate</a></nav>
+  <div id="stage"></div>
+</div></header>
+<main id="main"></main>
+<footer class="band"><div class="in small">
+  <p>Song details, covers and 30 second previews come from Deezer. Sample credits for songs outside the built-in library come from Wikipedia and MusicBrainz, and can be missing or wrong.</p>
+  <p>Built-in breakdowns were written with AI help. Tempo and key are estimated from the previews, so trust your ears over the numbers.</p>
+  <p>Most of these records are copyrighted. Clear a sample before you release or sell a track that uses it.</p>
+</div></footer>
+<div id="player" hidden><div id="prog"></div><button class="play" id="pp" aria-label="Pause"></button><img id="pi" alt=""><div><div id="pt"></div><div id="pa"></div></div><label><span id="sl">Speed: normal</span><input id="speed" type="range" min="-7" max="7" step="1" value="0"></label><button class="x" id="px">Close</button></div>
+<audio id="au" preload="none"></audio>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
